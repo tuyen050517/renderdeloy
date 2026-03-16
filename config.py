@@ -12,5 +12,5 @@
 
 import os
 class Config:
-    SQLALCHEMY_DATABASE_URI = "postgresql://test1:EG2KzOs6gBlYMseE1YiKyzheNdB2EX3H@dpg-d6pctn24d50c73a881ug-a/test_db_2krm"
+    SQLALCHEMY_DATABASE_URI = "postgresql://tuyendb:kOM6VPsPFlthKYCG0hCxcX9tHuQOHhAW@dpg-d6rq4hsr85hc73eikokg-a/tuyet_db"
     SQLALCHEMY_TRACK_MODIFICATIONS = False
